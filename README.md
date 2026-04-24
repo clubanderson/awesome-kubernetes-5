@@ -35,6 +35,8 @@ The list of CCMs that are hybrid cloud ready
 
 Tools and utilities that are used to manage cluster or workloads in hybrid environments.
 
+* **[KubeStellar Console](https://github.com/kubestellar/console)** - Open source AI-powered multi-cluster Kubernetes dashboard for hybrid edge and cloud environments. Provides real-time observability, CNCF integrations (Argo, Kyverno, Prometheus, and 20+ others), and AI-guided cluster operations. CNCF Sandbox project.
+
 ## Examples and tutorials
 
 Please add examples and tutorials that are related to hybrid cloud installations here.
